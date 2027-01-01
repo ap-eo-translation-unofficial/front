@@ -106,8 +106,8 @@
   "YourTournaments": "Viaj turniroj",
   "YourLadders": "Viaj ŝtuparaj konkursoj",
   "Dashboard": {
-    "layoutMode": "Aranĝo de la panelo",
-    "sectionTabs": "Sekcioj de la panelo",
+    "layoutMode": "Aranĝo de la stirpanelo",
+    "sectionTabs": "Sekcioj de la stirpanelo",
     "layout": {
       "vertical": "Vertikala",
       "tabbed": "Kun langetoj"
@@ -478,7 +478,7 @@
   "LevelMetaGame": "Al ĉiuj ludoj de {{game}}",
   "ListOf": "Listo de",
   "LogIn": "Ensaluti",
-  "LogInAliasHint": "Sur la ensaluta paĝo uzu la Abstract Play-uzantnomon, kiun vi elektis dum registrado.",
+  "LogInAliasHint": "Sur la ensaluta paĝo uzu la salutnomon de Abstract Play, kiun vi elektis dum registrado.",
   "LoginNameNavHint": "Ensalutu per via salutnomo de Abstract Play",
   "LogOut": "Elsaluti",
   "MakeMove": "Fari movon",
@@ -839,7 +839,7 @@
     "Withdraw": "Retiriĝi de la sekva",
     "Format": "Formato",
     "TwoLegBadge": "Du ludoj kontraŭ ĉiu kontraŭulo",
-    "TwoLegHelp": "Ĉiu parigo ludas dufoje kun alternaj sidlokoj (la dua ludo malfermiĝas kiam la unua finiĝas).",
+    "TwoLegHelp": "Ĉiu paro ludas dufoje kun alternaj sidlokoj (la dua ludo malfermiĝas kiam la unua finiĝas).",
     "TwoLegOption": "Du ludoj kontraŭ ĉiu kontraŭulo (alternaj sidlokoj)",
     "tabs": {
       "open": "Malfermitaj por aliĝo",
@@ -855,7 +855,7 @@
   "Arena": {
     "navTitle": "Areno (rekta tempo)",
     "pageTitle": "Areno",
-    "intro": "Ludu duludantajn ludojn en rekta tempo per Fischer-horloĝoj — de kugloludoj ĝis rekttempaj niveloj. Kreu malfermitan tablon, al kiu iu ajn povas aliĝi, aŭ fermitan tablon, ĉe kiu povas sidi nur via invitito (aliaj tamen povas observi kaj komenti). En ĉi tiu eldono ĉiuj arenaj ludoj estas nepritaksitaj.\n\nNur ludoj, kiuj subtenas du ludantojn, estas listigitaj. La horloĝoj estas striktaj: kiam via temporezervo atingas nulon, vi perdas pro tempo. Ferio en korespondaj ludoj ne paŭzigas la arenajn horloĝojn.\n\nTrarigardu la subajn tablojn por aliĝi al ies atendejo aŭ observi okazantan ludon. Tabla babilado disponeblas en la atendejo; sidantaj ludantoj povas babili dum la rekta ludado, kaj iu ajn povas komenti post la fino de la ludo. La areno uzas la tabulon por rekta ludado, ne la panelon de korespondaj ludoj, kaj ne ŝanĝas Glicko-pritaksojn dum la ludoj restas nepritaksitaj.",
+    "intro": "Ludu duludantajn ludojn en rekta tempo per Fischer-horloĝoj — de kugloludoj ĝis rekttempaj niveloj. Kreu malfermitan tablon, al kiu iu ajn povas aliĝi, aŭ fermitan tablon, ĉe kiu povas sidi nur via invitito (aliaj tamen povas observi kaj komenti). En ĉi tiu eldono ĉiuj arenaj ludoj estas nepritaksitaj.\n\nNur ludoj, kiuj subtenas du ludantojn, estas listigitaj. La horloĝoj estas striktaj: kiam via temporezervo atingas nulon, vi perdas pro tempo. Ferio en korespondaj ludoj ne paŭzigas la arenajn horloĝojn.\n\nTrarigardu la subajn tablojn por aliĝi al ies atendejo aŭ observi okazantan ludon. Tabla babilado disponeblas en la atendejo; sidantaj ludantoj povas babili dum la rekta ludado, kaj iu ajn povas komenti post la fino de la ludo. La areno uzas la tabulon por rekta ludado, ne la stirpanelon de korespondaj ludoj, kaj ne ŝanĝas Glicko-pritaksojn dum la ludoj restas nepritaksitaj.",
     "introExpand": "Legi pli",
     "introCollapse": "Montri malpli",
     "clockCopy": "La areno uzas striktajn Fischer-horloĝojn el la katalogo de la retejo. Ferio en korespondaj ludoj ne paŭzigas la arenajn horloĝojn.",
@@ -1830,7 +1830,7 @@
       "neutralButton": "Neŭtrala",
       "accents": "Avertoj kaj insignoj",
       "alertText": "Ago necesa",
-      "bulletSample": "Ero de la panelo",
+      "bulletSample": "Ero de la stirpanelo",
       "badgeHint": "Nombro da sciigoj",
       "moveTree": "Movarbo",
       "focusedMove": "e4",
@@ -1906,7 +1906,7 @@
     "labelScale": "Grandeco de koordinataj etikedoj",
     "labelScaleHelp": "Skaligas la literojn kaj nombrojn de vicoj kaj kolumnoj sur la tabulo (1 estas la defaŭlto de la ludo). La ŝovpeco etendiĝas de {{min}} ĝis {{max}}; uzu la nombran kampon aŭ la agordojn en JSON por aliaj pozitivaj valoroj.",
     "renderOptionsLabel": "Bildigaj opcioj",
-    "renderOptionsHelp": "Anstataŭigas la opciojn de la antaŭrigarda ludo kiam konservite. Markitaj eroj kongruas kun la JSON de la antaŭrigardo kiam vi ankoraŭ ne konservis opciojn.",
+    "renderOptionsHelp": "Anstataŭigas la opciojn de la antaŭrigarda ludo post konservado. Markitaj eroj kongruas kun la JSON de la antaŭrigardo kiam vi ankoraŭ ne konservis opciojn.",
     "renderOptions": {
       "hide-labels": "Kaŝi koordinatajn etikedojn",
       "hide-labels-half": "Kaŝi duonon de la koordinataj etikedoj",
@@ -2533,7 +2533,7 @@
       "feedback": "Sistemo de retrosciigoj"
     },
     "tagDesc": {
-      "dashboard": "Ĉefa panelo, eventoj kaj navigado en la retejo",
+      "dashboard": "Ĉefa stirpanelo, eventoj kaj navigado en la retejo",
       "games": "Katalogo de ludoj (/games), serĉado kaj ĉirkaŭaj elementoj de ludpaĝoj",
       "game_client": "Kliento dum ludo: bildigilo, variaĵoj, poentaroj, rotacio kaj luda interfaco",
       "tournaments": "Horarioj, kradoj, historio kaj babilado de turniroj",

@@ -283,7 +283,7 @@
     "createEvent": "Krei eventon",
     "createEventModalTitle": "Krei novan eventon",
     "createEventHelp": "Ĉi tiuj valoroj povas esti ŝanĝitaj poste. Datoj kaj horoj devas esti donitaj laŭ UTC.",
-    "createEventContact": "Por krei eventon, bonvolu kontakti unu el la programistoj per <1>Discord</1>.",
+    "createEventContact": "Por krei eventon, bonvolu kontakti unu el la programistoj per <0>Discord</0>.",
     "noOpenRegistration": "Neniu evento nun estas malfermita por aliĝoj.",
     "eventNameLabel": "Nomo de evento",
     "eventNameRequired": "La evento devas havi nomon.",
@@ -310,7 +310,7 @@
       "gamesTitle": "Ludoj",
       "gamesAsteriskNote": "Asterisko apud rezulto signifas, ke la organizanto mane ĝustigis ĝin.",
       "resultsTitle": "Rezultoj",
-      "resultsDisclaimer": "Ĉi tiuj rezultoj estas <1>neoficialaj</1>. Vidu la priskribon por la oficialaj rezultoj tabeligitaj de la organizanto. Ĉi tiu tabelo ne konsideras aferojn kiel liberajn vicojn. Ĝi simple resumas la rezultojn de la parigitaj ludoj, inkluzive de arbitraciaj decidoj.",
+      "resultsDisclaimer": "Ĉi tiuj rezultoj estas <0>neoficialaj</0>. Vidu la priskribon por la oficialaj rezultoj tabeligitaj de la organizanto. Ĉi tiu tabelo ne konsideras aferojn kiel liberajn vicojn. Ĝi simple resumas la rezultojn de la parigitaj ludoj, inkluzive de arbitraciaj decidoj.",
       "editorHelp1": "Malneta evento povas esti publikigita, se ĝia komenca dato estas post almenaŭ 24 horoj kaj ĝia priskribo ne estas malplena.",
       "editorHelp2": "Evento povas esti tute forigita se ĝi estas malneta, malfermita por aliĝoj, aŭ aktiva sed ankoraŭ ne havas kreitajn ludojn.",
       "editorHelp3": "La komenca dato povas esti ŝanĝita ĝis ludoj estas kreitaj.",
@@ -337,11 +337,11 @@
       "descriptionMarkdown": "Markdown estas ŝaltita",
       "descriptionNotEmpty": "La priskribo ne rajtas esti malplena.",
       "publishEventTitle": "Publikigi eventon",
-      "publishEventBody": "Vi estas malfermonta ĉi tiun eventon por aliĝoj. Ĝi tuj estos videbla al ĉiuj ludantoj. <1>Ĉi tio ne estas malfarebla!</1>",
-      "deleteEventBody": "Vi estas tute forigonta ĉi tiun eventon. <1>Ĉi tio ne estas malfarebla!</1> Tio eblas nur antaŭ ol ludoj estas kreitaj por la evento.",
+      "publishEventBody": "Vi estas malfermonta ĉi tiun eventon por aliĝoj. Ĝi tuj estos videbla al ĉiuj ludantoj. <0>Ĉi tio ne estas malfarebla!</0>",
+      "deleteEventBody": "Vi estas tute forigonta ĉi tiun eventon. <0>Ĉi tio ne estas malfarebla!</0> Tio eblas nur antaŭ ol ludoj estas kreitaj por la evento.",
       "closeEventTitle": "Fermi eventon",
       "closeEventSelectWinners": "Elektu la venkinton (aŭ venkintojn) kaj premu \"Aktualigi venkintojn\".",
-      "closeEventBody": "Vi estas markonta ĉi tiun eventon kiel finitan. <1>Ĉi tio ne estas malfarebla!</1> Bonvolu elekti la venkinton (aŭ venkintojn) kaj premu \"Fermi eventon\". La venkinto povas esti aktualigita iam ajn post la fino de la evento.",
+      "closeEventBody": "Vi estas markonta ĉi tiun eventon kiel finitan. <0>Ĉi tio ne estas malfarebla!</0> Bonvolu elekti la venkinton (aŭ venkintojn) kaj premu \"Fermi eventon\". La venkinto povas esti aktualigita iam ajn post la fino de la evento.",
       "selectWinnersLabel": "Elektu unu aŭ plurajn venkintojn de la evento:",
       "updateWinners": "Aktualigi venkintojn",
       "inviteBlockTitle": "Inviti aŭ bloki ludantojn",
@@ -374,7 +374,7 @@
       "proceedAnyway": "Daŭrigi malgraŭ tio",
       "errorsModalBody": "Viaj parigoj enhavas eblajn erarojn. Bonvolu kontroli la tabelon kaj solvi ĉiujn duoblaĵojn. Daŭrigu nur se vi certas, ke viaj parigoj estas ĝustaj.",
       "confirmGameCreation": "Konfirmi kreadon de ludoj",
-      "confirmCreateBody": "Vi estas kreonta ludojn, kiuj tuj komenciĝos. <1>Ĉi tio ne estas malfarebla!</1> Bonvolu kontroli viajn parigojn kaj tre certiĝu, ke ili estas ĝustaj, antaŭ ol daŭrigi.",
+      "confirmCreateBody": "Vi estas kreonta ludojn, kiuj tuj komenciĝos. <0>Ĉi tio ne estas malfarebla!</0> Bonvolu kontroli viajn parigojn kaj tre certiĝu, ke ili estas ĝustaj, antaŭ ol daŭrigi.",
       "deletePairing": "Forigi parigon",
       "errors": {
         "dupeExact": "Ĉi tiu kombino de p1, p2 kaj ludo estas preciza duoblaĵo de pli frua ero. Tio preskaŭ neniam estas dezirata.",
@@ -387,7 +387,7 @@
       "arbitrateTitle": "Arbitracii rezulton",
       "saveResult": "Konservi rezulton",
       "arbitrateNote": "Bonvolu noti, ke arbitraciitaj rezultoj ne aperos en la aŭtomate kreitaj ludraportoj. Ili validas nur kadre de ĉi tiu evento.",
-      "selectWinner": "Elektu la arbitraciitan venkinton de <1>la ludo {{gameName}}</1>:",
+      "selectWinner": "Elektu la arbitraciitan venkinton de <0>la ludo {{gameName}}</0>:",
       "gameSuffix": "ludo"
     },
     "loading": "Ŝargas eventojn…"
@@ -565,7 +565,7 @@
   "RatedGame": "Ĉi tio estos pritaksita ludo.",
   "RatedPlayersCount_one": "pritaksita ludanto",
   "RatedPlayersCount_other": "pritaksitaj ludantoj",
-  "RatingsList": "Pritaksoj de {{name}}",
+  "RatingsList": "Pritaksoj de <gameLink>{{name}}</gameLink>",
   "Reject": "Malakcepti",
   "RelatedSites": "Rilataj retejoj",
   "ResetDefault": "Restarigi defaŭltojn",
@@ -1196,7 +1196,7 @@
   "fatalError": {
     "title": "Io misfunkciis",
     "chunkMessage": "Nova versio de la retejo eble disponeblas. Bonvolu reŝargi la paĝon.",
-    "genericMessage": "Bonvolu reŝargi la paĝon. Se la problemo daŭras, bonvolu <1>raporti ĝin en nia Discord-servilo</1> aŭ uzi la suban butonon \"Raporti cimon\".",
+    "genericMessage": "Bonvolu reŝargi la paĝon. Se la problemo daŭras, bonvolu <0>raporti ĝin en nia Discord-servilo</0> aŭ uzi la suban butonon \"Raporti cimon\".",
     "discordLink": "raporti ĝin en nia Discord-servilo"
   },
   "standingChallenge": {
@@ -1206,7 +1206,7 @@
     "yesDelete": "Jes, forigi ĝin",
     "noCancel": "Ne, nuligi",
     "missingEntry": "Neniu ero de daŭra defio estis donita. Tio neniam devus okazi.",
-    "deleteConfirm": "Vi estas forigonta la jenan daŭran defion: <1>{{description}}</1>. Ĉu vi certas?",
+    "deleteConfirm": "Vi estas forigonta la jenan daŭran defion: <0>{{description}}</0>. Ĉu vi certas?",
     "noVariants": "neniu variaĵo"
   },
   "about": {
@@ -1215,7 +1215,7 @@
     "highlightsLink": "plena listo de ludoj"
   },
   "notFound": {
-    "body": "Neniu paĝo troviĝis ĉe <1>{{path}}</1>. Bonvolu uzi la navigbreton por reprovi. Vi ankaŭ povas <2>raporti cimon en la programo</2> aŭ <3>afiŝi en nia Discord-servilo</3>.",
+    "body": "Neniu paĝo troviĝis ĉe <pathCode>{{path}}</pathCode>. Bonvolu uzi la navigbreton por reprovi. Vi ankaŭ povas <bugLink>raporti cimon en la programo</bugLink> aŭ <discordLink>afiŝi en nia Discord-servilo</discordLink>.",
     "reportLink": "afiŝi cimraporton en nia Discord-servilo"
   },
   "footer": {
@@ -1226,7 +1226,7 @@
     "github": "GitHub",
     "legalLink": "Uzkondiĉoj kaj privateca politiko",
     "betaBanner": "La retejo estas nun beta-testata!",
-    "feedbackCta": "Foliumu <1>cimraportojn</1> kaj <2>ideojn pri funkcioj</2>, <3>raportu cimon</3>, aŭ babilu kun ni en <4>Discord</4>."
+    "feedbackCta": "Foliumu <bugsLink>cimraportojn</bugsLink> kaj <ideasLink>ideojn pri funkcioj</ideasLink>, <reportLink>raportu cimon</reportLink>, aŭ babilu kun ni en <discordLink>Discord</discordLink>."
   },
   "explore": {
     "intro": "Ĉi tiu paĝo ebligas esplori diversajn manierojn ordigi la liston de ludoj. Elektu la deziratan vidon malsupre. Klako sur la nomo de ludo kondukos vin al ĝia ĉefpaĝo kun pliaj informoj.",
@@ -1673,7 +1673,7 @@
     "deleting": "Forigante…",
     "yesDelete": "Jes, forigi ĝin",
     "noCancel": "Ne, nuligi",
-    "deleteConfirm": "Vi estas forigonta la roboton <1>{{name}}</1>. Ĉi tio malligos ĉiujn pasintajn ludregistrojn de ĉi tiu roboto. Se vi nur perdis vian klientan sekreton, vi povas generi novan per la butono „Ŝanĝi sekreton“. Forigo de roboto estas nerefarebla! Ĉu vi certe volas forigi ĉi tiun roboton?",
+    "deleteConfirm": "Vi estas forigonta la roboton <0>{{name}}</0>. Ĉi tio malligos ĉiujn pasintajn ludregistrojn de ĉi tiu roboto. Se vi nur perdis vian klientan sekreton, vi povas generi novan per la butono „Ŝanĝi sekreton“. Forigo de roboto estas nerefarebla! Ĉu vi certe volas forigi ĉi tiun roboton?",
     "saving": "Konservante…",
     "credentialsWarningBoth": "Ĉi tiuj aŭtentigiloj montriĝas nur unufoje. Kopiu la klientan identigilon kaj la klientan sekreton, kaj sekure konservu ilin antaŭ ol fermi ĉi tiun dialogon.",
     "credentialsWarningSecretOnly": "Via klienta identigilo ne ŝanĝiĝis. Ĉi tiu nova klienta sekreto montriĝas nur unufoje—kopiu kaj sekure konservu ĝin antaŭ ol fermi ĉi tiun dialogon.",
@@ -1709,8 +1709,8 @@
       "jsonToInject": "Enmetota JSON",
       "pasteJsonPlaceholder": "Algluu JSON-on ĉi tie",
       "injectJson": "Enmeti JSON-on!",
-      "customCssWarning1": "Eblas adapti la CSS-on de ĉiuj okazoj de ĉi tiu specifa ludo. <1>Oni ne faru tion senpripense!</1> Ne enmetu kodon, kiun vi ne komprenas aŭ kiun ne kontrolis fidata homo. Abstract Play kaj ĝiaj programistoj ne respondecas pri problemoj, kiuj povas okazi dum la uzado de ĉi tiu funkcio.",
-      "customCssWarning2": "Se vi certe volas daŭrigi, algluu la CSS-kodon sube kaj premu „Konservi“. Se ĉio paneos, malfermu la programistan konzolon kaj vakigu la lokan memorŝlosilon <1>custom-css</1>; tio devus restarigi ĉion. Vidu la vikion por dokumentado, kaj aliĝu al ni en Discord por diskuti.",
+      "customCssWarning1": "Eblas adapti la CSS-on de ĉiuj okazoj de ĉi tiu specifa ludo. <0>Oni ne faru tion senpripense!</0> Ne enmetu kodon, kiun vi ne komprenas aŭ kiun ne kontrolis fidata homo. Abstract Play kaj ĝiaj programistoj ne respondecas pri problemoj, kiuj povas okazi dum la uzado de ĉi tiu funkcio.",
+      "customCssWarning2": "Se vi certe volas daŭrigi, algluu la CSS-kodon sube kaj premu „Konservi“. Se ĉio paneos, malfermu la programistan konzolon kaj vakigu la lokan memorŝlosilon <0>custom-css</0>; tio devus restarigi ĉion. Vidu la vikion por dokumentado, kaj aliĝu al ni en Discord por diskuti.",
       "pasteCssPlaceholder": "Algluu CSS-kodon ĉi tie",
       "activateCustomCss": "Aktivigi propran CSS-on?",
       "accountCssOverridesLocal": "Propra CSS el via konto (la paĝo por adapti agordojn) estas aktiva por ĉi tiu ludo. Ŝanĝoj ĉi tie konserviĝas nur en ĉi tiu aparato kaj ne aplikiĝos ĝis la CSS de via konto estos forigita."
